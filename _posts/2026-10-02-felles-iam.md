@@ -11,7 +11,9 @@ show_last_modified: true
 ---
 > **Sorry, this post is in 🇳🇴Norwegian🇳🇴.**
 > 
-> It’s a collection of Norwegian news stories about the Norwegian Ministry of Education imposing a new <abbr title="Identity and Access Management">IAM</abbr> system on the <abbr title="Higher Education">HE</abbr> sector in Norway, which is what I do for work. Riveting stuff, to be sure – but in Norwegian.
+> **2026-11-30**: The Register has written an English article about this stuff: [Norway's biggest universities resist an identity crisis made in America](https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264)
+> 
+> Apart from that one, this is a collection of Norwegian news stories about the Norwegian Ministry of Education imposing a new <abbr title="Identity and Access Management">IAM</abbr> system on the <abbr title="Higher Education">HE</abbr> sector in Norway, which is what I do for work. Riveting stuff, to be sure – but in Norwegian.
 {: .prompt-info }
 
 Jeg [jobber](https://www.usit.uio.no/om/organisasjon/iti/int/ansatte/tvl/) med «<abbr title="Identity and Access Management">IAM</abbr>», altså «identitets- og tilgangsstyring», ved Universitetet i Oslo. Det har jeg gjort i ca. 15 år, og det har alltid vært et ganske rolig fagområde. Sommeren/høsten 2026 ble imidlertid IAM-tjenester i <abbr title="Universitets- og høgskole">UH</abbr>-sektoren plutselig gjenstand for et noenlunde heftig offentlig ordskifte, både på Stortinget og i media.
@@ -91,3 +93,4 @@ Dette er en liste over mediesaker og andre offentlige utspill om «Felles IAM»-
 - [Kontrollkomiteen med nye spørsmål til statsråden om Felles IAM](https://www.khrono.no/kontrollkomiteen-med-nye-sporsmal-til-statsraden-om-felles-iam/1099287) (Khrono)
 - [UiO og NTNU nektar å fylgja pålegget om å innføra omstridt IT-system](https://www.uniforum.uio.no/nyheter/2026/11/uio-og-ntnu-nektar-a-fylgja-palegget-fra-kd-om-a-i.html) (Uniforum)
 - [NTNU og UiO seier nei til IT-system: Risikoen er for høg](https://www.universitetsavisa.no/arne-benjaminsen-bjorn-haugstad-datasikkerhet/ntnu-og-uio-seier-nei-til-it-system-risikoen-er-for-hog/470770) (Universitetsavisa)
+- [Norway's biggest universities resist an identity crisis made in America](https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264) (The Register)
