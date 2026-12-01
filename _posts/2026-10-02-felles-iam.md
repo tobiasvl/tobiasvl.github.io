@@ -94,3 +94,4 @@ Dette er en liste over mediesaker og andre offentlige utspill om «Felles IAM»-
 - [UiO og NTNU nektar å fylgja pålegget om å innføra omstridt IT-system](https://www.uniforum.uio.no/nyheter/2026/11/uio-og-ntnu-nektar-a-fylgja-palegget-fra-kd-om-a-i.html) (Uniforum)
 - [NTNU og UiO seier nei til IT-system: Risikoen er for høg](https://www.universitetsavisa.no/arne-benjaminsen-bjorn-haugstad-datasikkerhet/ntnu-og-uio-seier-nei-til-it-system-risikoen-er-for-hog/470770) (Universitetsavisa)
 - [Norway's biggest universities resist an identity crisis made in America](https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264) (The Register)
+- [Stortinget feilinformert om nytt IT-system. Igjen](https://www.khrono.no/stortinget-feilinformert-om-nytt-it-system-igjen/1104544) (Khrono)
