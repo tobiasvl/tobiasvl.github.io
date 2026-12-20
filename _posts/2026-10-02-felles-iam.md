@@ -20,6 +20,7 @@ Jeg [jobber](https://www.usit.uio.no/om/organisasjon/iti/int/ansatte/tvl/) med �
 
 Dette er en liste over mediesaker og andre offentlige utspill om «Felles IAM»-prosjektet fra denne perioden, i omvendt kronologisk rekkefølge. Noen saker er bak betalingsmur🔒. Hvis det mangler noe på lista, si gjerne fra i kommentarfeltet nederst på siden.
 
+- [Statsministerens kontor vil ikke svare om egen rolle i betent IT-sak](https://www.khrono.no/statsministerens-kontor-vil-ikke-svare-om-egen-rolle-i-betent-it-sak/1108295) (Khrono, 2026-12-18)
 - [Stortinget feilinformert om nytt IT-system. Igjen](https://www.khrono.no/stortinget-feilinformert-om-nytt-it-system-igjen/1104544) (Khrono, 2026-12-01)
 - [Norway's biggest universities resist an identity crisis made in America](https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264) (The Register, 2026-11-30)
 - [NTNU og UiO seier nei til IT-system: Risikoen er for høg](https://www.universitetsavisa.no/arne-benjaminsen-bjorn-haugstad-datasikkerhet/ntnu-og-uio-seier-nei-til-it-system-risikoen-er-for-hog/470770) (Universitetsavisa, 2026-11-26)
